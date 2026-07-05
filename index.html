@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Analytics Academy</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">PAA</div>
+        <div>
+          <h1>Product Analytics Academy</h1>
+          <p>Road to Singapore 🇸🇬</p>
+        </div>
+      </div>
+      <nav>
+        <button class="nav active" data-view="dashboard">Dashboard</button>
+        <button class="nav" data-view="lessons">Lessons</button>
+        <button class="nav" data-view="roadmap">Roadmap</button>
+        <button class="nav" data-view="portfolio">Portfolio</button>
+        <button class="nav" data-view="links">Study Links</button>
+      </nav>
+      <div class="sidebar-card">
+        <p class="label">Current Track</p>
+        <strong>Product Analytics</strong>
+        <small>SQL → Tableau → Product Metrics → Stats → Python</small>
+      </div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Welcome back, Shikhar</p>
+          <h2 id="pageTitle">Dashboard</h2>
+        </div>
+        <div class="actions">
+          <button id="resetBtn" class="ghost">Reset Progress</button>
+          <button id="themeBtn">Toggle Theme</button>
+        </div>
+      </header>
+
+      <section id="dashboard" class="view active">
+        <div class="hero">
+          <div>
+            <p class="eyebrow">Mission</p>
+            <h3>Become Singapore-ready for Product Analytics roles in 24 months.</h3>
+            <p>Daily study, real projects, interview practice, and a portfolio that proves your skills.</p>
+          </div>
+          <div class="hero-stat">
+            <span id="overallProgress">0%</span>
+            <small>Overall Progress</small>
+          </div>
+        </div>
+
+        <div class="grid three">
+          <div class="card">
+            <p class="label">Current Module</p>
+            <h3>Advanced SQL</h3>
+            <p>Master business queries, joins, CTEs, windows, cohorts, and retention.</p>
+          </div>
+          <div class="card">
+            <p class="label">Today’s Mission</p>
+            <h3 id="todayLesson">Day 1 — SQL Foundations</h3>
+            <p>Complete the lesson checklist and mark it done.</p>
+          </div>
+          <div class="card">
+            <p class="label">Next Badge</p>
+            <h3>SQL Apprentice</h3>
+            <p>Complete 5 lessons to unlock.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="section-head">
+            <h3>Progress Tracker</h3>
+            <span id="doneCount">0 / 24 lessons done</span>
+          </div>
+          <div class="bar"><div id="progressBar"></div></div>
+        </div>
+
+        <div class="card">
+          <h3>How to Use This LMS</h3>
+          <ol class="steps">
+            <li>Go to <strong>Lessons</strong> and start with Day 1.</li>
+            <li>Use the links and complete the task.</li>
+            <li>Tick the lesson as done.</li>
+            <li>Come back to ChatGPT and say: <strong>“PAA Day 1 done, review me.”</strong></li>
+            <li>Your browser will remember progress on the same device/browser.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="lessons" class="view">
+        <p class="eyebrow">Semester 1</p>
+        <h3>Module 1 — Advanced SQL</h3>
+        <div id="lessonList" class="lesson-list"></div>
+      </section>
+
+      <section id="roadmap" class="view">
+        <div class="grid two">
+          <div class="card"><h3>Semester 1: Foundation</h3><p>Advanced SQL, Tableau, product metrics, statistics, and product thinking.</p></div>
+          <div class="card"><h3>Semester 2: Technical Depth</h3><p>Python, automation, Amplitude/Mixpanel, Looker, data modeling, GitHub.</p></div>
+          <div class="card"><h3>Semester 3: Product Analytics</h3><p>Experimentation, feature launches, KPI frameworks, case studies, storytelling.</p></div>
+          <div class="card"><h3>Semester 4: Singapore Push</h3><p>Resume, LinkedIn, recruiter outreach, mock interviews, salary negotiation.</p></div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="view">
+        <div class="card">
+          <h3>Portfolio Projects</h3>
+          <div id="projectList"></div>
+        </div>
+      </section>
+
+      <section id="links" class="view">
+        <div class="grid two">
+          <a class="link-card" href="https://sqlbolt.com/" target="_blank">SQLBolt</a>
+          <a class="link-card" href="https://datalemur.com/" target="_blank">DataLemur</a>
+          <a class="link-card" href="https://leetcode.com/problemset/database/" target="_blank">LeetCode SQL</a>
+          <a class="link-card" href="https://www.tableau.com/learn/training" target="_blank">Tableau Training</a>
+          <a class="link-card" href="https://academy.amplitude.com/" target="_blank">Amplitude Academy</a>
+          <a class="link-card" href="https://www.kaggle.com/learn" target="_blank">Kaggle Learn</a>
+          <a class="link-card" href="https://www.khanacademy.org/math/statistics-probability" target="_blank">Khan Academy Stats</a>
+          <a class="link-card" href="https://mode.com/sql-tutorial/" target="_blank">Mode SQL Tutorial</a>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
